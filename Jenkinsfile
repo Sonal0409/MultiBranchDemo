@@ -32,15 +32,9 @@ pipeline {
            sh 'echo "package application..."'
          }
 
-     }
-  
-   	
 
-     stage("Deploy application") { 
-      
-         steps { 
-           sh 'echo "Deployment application..."'
-         }
+  
+
 
      }
   
